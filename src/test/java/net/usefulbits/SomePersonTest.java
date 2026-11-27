@@ -24,9 +24,9 @@ public class SomePersonTest {
         System.out.println("##teamcity[blockOpened name='<ImportUsersFromFile>']");
         
         try{
-            if (System.getenv(TEAMCITY_VERSION) != null || !System.getenv("TEAMCITY_VERSION").isEmpty()){
-                Thread.sleep(100);
-            }
+               if (System.getenv(TEAMCITY_VERSION) != null || !System.getenv("TEAMCITY_VERSION").isEmpty()){
+                   Thread.sleep(100);
+               }
         } catch (InterruptedException ie){
             System.out.println("Something went wrong");
         }
@@ -227,6 +227,11 @@ public class SomePersonTest {
     //     assertFalse (true);
     // }
 
+    @Test
+    // @Ignore("ignore test with simple name")
+    public void shouldBeIgnored(){
+        assertTrue(false);
+    }
     @Test
     // @Ignore("ignore test with simple name")
     public void shouldBeIgnored(){
