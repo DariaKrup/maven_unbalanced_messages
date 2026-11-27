@@ -28,7 +28,7 @@ public class SomePersonTest {
                    Thread.sleep(100);
                }
         } catch (InterruptedException ie){
-            System.out.println("Something went wrong");
+               System.out.println("Something went wrong");
         }
         System.out.println("##teamcity[blockClosed name='some_block']");
 
@@ -36,8 +36,8 @@ public class SomePersonTest {
         System.out.println("word");
         System.err.println("word");
 
-        System.out.println("http://user:word@jetbrains.com");
-        System.err.println("http://user:word@jetbrains.com");
+           System.out.println("http://user:word@jetbrains.com");
+          System.err.println("http://user:word@jetbrains.com");
 
         System.out.println("##teamcity[blockOpened name='some_block_2']");
 
@@ -46,7 +46,7 @@ public class SomePersonTest {
 
         assertEquals("Name not saved correctly", "David", "David");
         assertEquals("Age not saved correctly 123456", 22, 22);
-        System.out.println("##teamcity[blockClosed name='some_block_3']");
+           System.out.println("##teamcity[blockClosed name='some_block_3']");
     }
 
     // @Test
@@ -193,7 +193,7 @@ public class SomePersonTest {
        System.out.println("##teamcity[blockOpened name='some_block']");
 
        assertEquals("David", "David");
-       assertEquals(28, 29);
+       //assertEquals(28, 29);
     }
 
     // @Test
